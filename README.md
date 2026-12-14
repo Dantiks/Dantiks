@@ -44,3 +44,5 @@ Also: web scraping, deployment on Hetzner, WordPress → Sanity migrations.
 Hire me on Fiverr: [@daniel_devcraft](https://www.fiverr.com/daniel_devcraft) · or open an issue / DM me here.
 
 <sub>Compass College — Product Design & IT, 2026</sub>
+
+📄 [Resume (PDF)](Daniel_Amanov_Resume.pdf)
