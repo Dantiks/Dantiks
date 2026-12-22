@@ -1,7 +1,7 @@
 # Daniel Amanov
 
 **AI/LLM & Bot Engineer — Central Asian languages**
-Bishkek, Kyrgyzstan · UTC+6 · Kyrgyz (native), Russian, English · working with Tajik and Uzbek in STT/translation
+Bishkek, Kyrgyzstan · UTC+6 · Russian (native), English (C1) · working with Tajik and Uzbek in STT/translation
 
 I build speech-to-text and LLM bots that work for languages most tools treat as an afterthought.
 
